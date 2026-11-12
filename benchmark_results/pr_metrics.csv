@@ -1,0 +1,3 @@
+model,AP@0.5,best_F1,best_thr,P_at_best_F1,R_at_best_F1,median_ms,p95_ms
+RetinaFace,0.7363,0.7812,0.277,0.8894,0.6965,54.1,278.9
+YOLOv8-Face,0.6852,0.7374,0.224,0.8580,0.6466,11.7,14.7

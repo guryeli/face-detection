@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "n_per_category": 1000,
+  "iou_threshold": 0.5,
+  "seed": 42,
+  "models": {
+    "RetinaFace": {
+      "AP@0.5": 0.7362547534065922,
+      "best_F1": 0.7812476797191432,
+      "best_threshold": 0.27654504776000977,
+      "precision_at_best_F1": 0.8894035704625372,
+      "recall_at_best_F1": 0.6965444194359857,
+      "timings_ms": {
+        "median_ms": 54.076110500318464,
+        "mean_ms": 87.48952663634239,
+        "p95_ms": 278.88219064998333
+      }
+    },
+    "YOLOv8-Face": {
+      "AP@0.5": 0.6852114704243903,
+      "best_F1": 0.7374063783517688,
+      "best_threshold": 0.22386565804481506,
+      "precision_at_best_F1": 0.857971116342809,
+      "recall_at_best_F1": 0.6465510393221237,
+      "timings_ms": {
+        "median_ms": 11.692937499901745,
+        "mean_ms": 13.76862552089626,
+        "p95_ms": 14.686472100129322
+      }
+    }
+  },
+  "figures": [
+    "benchmark_results/figures/pr_curves.png",
+    "benchmark_results/figures/conf_vs_f1.png",
+    "benchmark_results/figures/score_dist.png"
+  ]
+}

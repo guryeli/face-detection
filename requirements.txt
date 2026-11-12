@@ -1,0 +1,40 @@
+# Face Detection Benchmark — Dependencies (Python 3.10+ recommended)
+
+# --- Image processing ---
+# NOTE: opencv-python and opencv-contrib-python must NOT be installed in the SAME environment
+# (cv2 conflicts). Pick one of them; by default we do not add contrib.
+opencv-python>=4.8.0
+Pillow>=10.0.0
+numpy>=1.24.0
+scipy>=1.11.0
+
+# --- Deep learning frameworks ---
+tensorflow>=2.13.0
+tf-keras>=2.15.0          # retinaface needs tf-keras for compatibility with keras 3
+torch>=2.0.0
+torchvision>=0.15.0
+
+# --- Face detection models ---
+# retina-face (package name on PyPI is hyphenated; import: `from retinaface import RetinaFace`)
+retina-face>=0.0.17
+mtcnn>=0.1.1
+ultralytics>=8.0.0
+dill>=0.3.7               # ultralytics expects this for some .pt files
+
+# --- Evaluation + visualization ---
+matplotlib>=3.7.0
+seaborn>=0.12.0
+pandas>=2.0.0
+scikit-learn>=1.3.0
+tqdm>=4.65.0
+
+# --- Academic (shared metrics module) ---
+# (in-project: utils/face_metrics.py; no extra package needed)
+
+# --- Apple Silicon note ---
+# For Tensorflow: pip install tensorflow-macos tensorflow-metal (optional)
+# For PyTorch: pip install torch torchvision (MPS enabled automatically)
+
+# --- YOLOv8-Face weight ---
+# wget https://github.com/derronqi/yolov8-face/releases/download/v0.0.0/yolov8n-face.pt
+# or yolov8l-face.pt (more accurate); expected in the project root.
