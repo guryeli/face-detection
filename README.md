@@ -195,6 +195,8 @@ Inside `benchmark_results/analiz.txt` and `comparison_chart.png` — regenerated
 This project is released under the GNU Affero General Public License v3.0. See `LICENSE`.
 YOLOv8 is AGPL-3.0, so this code is AGPL-3.0 as well.
 
+The images and labels under `WIDER_val/` and `wider_face_split/` are the third-party WIDER Face dataset. They are not covered by this AGPL license. Copyright remains with their owners. Download the set from [WIDER Face](http://shuoyang1213.me/WIDERFACE/).
+
 Master's Thesis Project — Enes Güryeli, 2026.
 
 ---
