@@ -192,7 +192,10 @@ Inside `benchmark_results/analiz.txt` and `comparison_chart.png` — regenerated
 
 ## 7. License & Contact
 
-For academic research. Master's Thesis Project — 2026.
+This project is released under the GNU Affero General Public License v3.0. See `LICENSE`.
+YOLOv8 is AGPL-3.0, so this code is AGPL-3.0 as well.
+
+Master's Thesis Project — Enes Güryeli, 2026.
 
 ---
 
