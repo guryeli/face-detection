@@ -190,12 +190,30 @@ Inside `benchmark_results/analiz.txt` and `comparison_chart.png` — regenerated
 - **GPU/MPS speed re-measure** — this study is on CPU; the speed ranking may change on production hardware.
 - **Stronger YOLOv8 versions** (s/m/x) and **ensemble** trials.
 
+## Data
+
+The datasets are **not** included in this repository. Download them from the original source and place them as shown:
+
+- WIDER Face (validation images + annotation files): http://shuoyang1213.me/WIDERFACE/ → `WIDER_val/` and `wider_face_split/`
+
+Each dataset remains subject to its own license and terms of use (WIDER Face: CC BY-NC-ND 4.0, non-commercial research only).
+
+## Citation
+
+If you use this code, please cite the software archive:
+
+> Güryeli, M. E., & Deniz, C. (2026). *Realtime Surveillance: Source code for face, weapon, abandoned object and crowd anomaly detection* (Version 1.2) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24743273
+
+This code was developed as part of the master's thesis of M. E. Güryeli at Aydın Adnan Menderes University, supervised by Assoc. Prof. Dr. Coşkun Deniz. A `CITATION.cff` file is provided ("Cite this repository" on GitHub).
+
+**Related repositories** — integrated application: [realtime-surveillance](https://github.com/guryeli/realtime-surveillance) · components: [face-detection](https://github.com/guryeli/face-detection), [face-matching](https://github.com/guryeli/face-matching), [weapon-detection](https://github.com/guryeli/weapon-detection), [abandoned-object-detection](https://github.com/guryeli/abandoned-object-detection), [crowd-anomaly-detection](https://github.com/guryeli/crowd-anomaly-detection).
+
 ## 7. License & Contact
 
 This project is released under the GNU Affero General Public License v3.0. See `LICENSE`.
 YOLOv8 is AGPL-3.0, so this code is AGPL-3.0 as well.
 
-The images and labels under `WIDER_val/` and `wider_face_split/` are the third-party WIDER Face dataset. They are not covered by this AGPL license. Copyright remains with their owners. Download the set from [WIDER Face](http://shuoyang1213.me/WIDERFACE/).
+The WIDER Face dataset is not distributed with this repository and is not covered by this license (see **Data**).
 
 Master's Thesis Project — Enes Güryeli, 2026.
 
